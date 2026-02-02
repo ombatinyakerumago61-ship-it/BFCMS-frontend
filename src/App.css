@@ -1,0 +1,77 @@
+.App {
+    min-height: 100vh;
+}
+
+/* Override sonner toaster position */
+[data-sonner-toaster] {
+    --width: 356px;
+}
+
+/* Custom focus styles */
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+button:focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Loading spinner */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* Page transitions */
+.page-enter {
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.page-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 300ms, transform 300ms;
+}
+
+/* Card hover lift */
+.card-lift {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Table row hover */
+.table-row-hover:hover {
+    background-color: hsl(var(--muted) / 0.5);
+}
+
+/* Badge variants */
+.badge-gold {
+    background: linear-gradient(135deg, #F7931E 0%, #FFD700 100%);
+    color: white;
+}
+
+/* Dark mode image brightness */
+.dark img {
+    filter: brightness(0.95);
+}
+
+/* Custom selection color */
+::selection {
+    background: hsl(var(--secondary) / 0.3);
+    color: hsl(var(--foreground));
+}
